@@ -1,4 +1,4 @@
-# PROBEst v.0.1.2
+# PROBEst v.0.1.3
 
 ### St. Petersburg Tool for Generating Nucleotide Probes with Specified Properties
 
@@ -76,7 +76,7 @@ To install PROBEst, follow these steps:
 ```bash
 git clone github.com/CTLab-ITMO/PROBEst/
 cd PROBEst
-python setup.py develop
+pip install -e .
 ```
 
 ---

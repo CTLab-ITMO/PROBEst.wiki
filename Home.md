@@ -1,4 +1,4 @@
-# PROBEst v.0.1.3
+# PROBEst v.0.1.4
 
 ### St. Petersburg Tool for Generating Nucleotide Probes with Specified Properties
 
